@@ -60,4 +60,4 @@
 ### Getting Started
  TODO...
  
-[Latest release](#Teste)
+[Latest release](Teste)
